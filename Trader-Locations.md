@@ -5,7 +5,7 @@
 # Mechanic
 ![](https://raw.githubusercontent.com/srwxr-xr-x/InRaidTraders/refs/heads/main/Github/Resources/Mechanic.png)
 # Ragman
-![](https://raw.githubusercontent.com/srwxr-xr-x/InRaidTraders/refs/heads/main/Github/Resources/Mechanic.png)
+![](https://raw.githubusercontent.com/srwxr-xr-x/InRaidTraders/refs/heads/main/Github/Resources/Ragman.png)
 # Skier
 ![](https://raw.githubusercontent.com/srwxr-xr-x/InRaidTraders/refs/heads/main/Github/Resources/Skier.png)
 # Peacekeeper
